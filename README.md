@@ -109,7 +109,7 @@ DATABASE_URL="file:./dev.db"
 
 ## Stack
 
-- Node.js: `^22.12 || ^24.0`
+- Node.js: `^22.23.4 || ^24.22.1 || ^26.12.1`
 - Express: `^5.2.1`
 - TypeScript: `^5.9.2`
 - Prisma ORM: `prisma ^7.5.0` and `@prisma/client ^7.5.0`
