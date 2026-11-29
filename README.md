@@ -116,6 +116,8 @@ DATABASE_URL="file:./dev.db"
 - SQLite via libsql: `@libsql/client ^0.17.0` and `@prisma/adapter-libsql ^7.5.0`
 - Dev tooling: `tsx ^4.20.5` and `dotenv ^16.4.7`
 
+New to Express or debugging Node? The [Node.js tutorial in VS Code](https://code.visualstudio.com/docs/nodejs/nodejs-tutorial?WT.mc_id=studentamb_478515) walks through an Express app and how to set breakpoints in it.
+
 If you enjoyed the package, consider buying me a virtual coffee ☕ @ [buymeacoffee.com](https://buymeacoffee.com/mykalstele4)
 
 <a href="https://buymeacoffee.com/mykalstele4"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="150" alt="Buy Me A Coffee"></a>
